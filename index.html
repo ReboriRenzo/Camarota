@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CAMAROTA TURISMO — Viajes grupales nacionales e internacionales para instituciones de danza y eventos. Conectamos personas, experiencias y lugares." />
+  <title>CAMAROTA TURISMO · Experiencias de viaje para la danza</title>
+
+  <!-- Tipografía Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#0D1B3D', light: '#16275A', dark: '#070F24' },
+            gold: { DEFAULT: '#F5A623', light: '#FFC15E', dark: '#D98A0B' },
+          },
+          fontFamily: { sans: ['Poppins', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="font-sans text-white antialiased">
+
+  <!-- ====== PROGRESO DE SCROLL ====== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ====== NAVBAR ====== -->
+  <header id="navbar">
+    <nav class="nav-inner">
+      <a href="#hero" class="brand magnetic" data-cursor>
+        <img src="assets/logo-camarota.png" alt="CAMAROTA TURISMO" class="brand-logo" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link" data-cursor>Nosotros</a></li>
+        <li><a href="#destinos" class="nav-link" data-cursor>Viajes</a></li>
+        <li><a href="#tips" class="nav-link" data-cursor>Tips</a></li>
+        <li><a href="#contacto" class="nav-link" data-cursor>Contacto</a></li>
+      </ul>
+      <a href="#contacto" class="btn-gold btn-shine magnetic nav-cta" data-cursor>
+        <i class="fa-brands fa-whatsapp"></i> Cotizar
+      </a>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       CONTENIDO (se desliza sobre el footer al final)
+       ============================================================ -->
+  <main class="content">
+
+    <!-- ====== HERO ====== -->
+    <section id="hero" class="hero">
+      <div class="hero-slider" id="heroSlider">
+        <div class="hero-slide active" style="background-image:url('assets/fondo%20inicio/Fondo1.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('assets/fondo%20inicio/fondo%202.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('assets/fondo%20inicio/fondo%203.jpg')"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-aurora"></div>
+      <canvas id="particles" class="hero-particles"></canvas>
+      <div class="hero-inner">
+        <p class="hero-eyebrow" data-reveal>Viajes grupales nacionales e internacionales</p>
+        <h1 class="hero-title" data-reveal-words>
+          Conectamos personas, experiencias y lugares
+        </h1>
+        <p class="hero-sub" data-reveal>
+          Diseñamos viajes que transforman cada presentación, gira o competencia
+          en un recuerdo inolvidable. El movimiento del arte, ahora también en el mundo.
+        </p>
+        <div class="hero-actions" data-reveal>
+          <a href="#destinos" class="btn-gold btn-shine magnetic" data-cursor>
+            Ver nuestras salidas <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contacto" class="btn-ghost magnetic" data-cursor>
+            <i class="fa-brands fa-whatsapp"></i> Hablar con nosotros
+          </a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" data-cursor aria-label="Bajar">
+        <span class="mouse"><span class="wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- ====== SOBRE NOSOTROS (scroll text-highlight) ====== -->
+    <section id="about" class="about">
+      <p class="section-eyebrow center" data-reveal>Sobre nosotros</p>
+      <h2 class="about-highlight" data-highlight>
+        Somos una agencia de viajes especializada en el acompañamiento de viajes grupales.
+        Diseñamos salidas nacionales e internacionales para instituciones, familias y empresas.
+        Trabajamos con eventos de danza y deporte, jubilados y estudiantes.
+      </h2>
+
+      <div class="about-grid">
+        <div class="about-media">
+          <div class="about-img reveal-mask" data-parallax="-40" data-cursor>
+            <div class="about-img-fill" style="background-image:url('https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=900&q=80')"></div>
+          </div>
+          <div class="about-img-sub reveal-mask" data-parallax="40" data-cursor>
+            <div class="about-img-fill" style="background-image:url('https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=600&q=80')"></div>
+          </div>
+          <div class="about-badge"><i class="fa-solid fa-users"></i><span>Viajes<br>grupales</span></div>
+        </div>
+        <div class="about-features">
+          <div class="about-feature" data-reveal>
+            <div class="f-icon"><i class="fa-solid fa-earth-americas"></i></div>
+            <h3>Nacional e internacional</h3>
+            <p>Salidas dentro y fuera del país para instituciones, familias y empresas.</p>
+          </div>
+          <div class="about-feature" data-reveal>
+            <div class="f-icon"><i class="fa-solid fa-people-group"></i></div>
+            <h3>Acompañamiento grupal</h3>
+            <p>Coordinamos logística, traslados y alojamiento para que viajen con tranquilidad.</p>
+          </div>
+          <div class="about-feature" data-reveal>
+            <div class="f-icon"><i class="fa-solid fa-star"></i></div>
+            <h3>Danza y deporte</h3>
+            <p>Eventos, competencias, encuentros y giras pensadas para cada disciplina.</p>
+          </div>
+          <div class="about-feature" data-reveal>
+            <div class="f-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>Jubilados y estudiantes</h3>
+            <p>Salidas para la tercera edad, egresados y grupos estudiantiles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== DESTINOS (scroll horizontal con pin) ====== -->
+    <section id="destinos" class="destinos">
+      <div class="destinos-bg">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+      <div class="destinos-track" id="destinosTrack">
+        <!-- Panel intro -->
+        <div class="destino-panel destino-intro">
+          <p class="section-eyebrow">Nuestras salidas</p>
+          <h2 class="panel-title">Viajes para <span class="text-gold">cada grupo</span></h2>
+          <p class="panel-sub">Desplazate <i class="fa-solid fa-arrow-right-long"></i> y descubrí la salida ideal para vos.</p>
+        </div>
+
+        <!-- Cards -->
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1777904257177-f520bc1b10c3?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Tercera edad</span><h3>Jubilados</h3><p>Viajes pensados para disfrutar sin apuros: ritmo tranquilo, comodidad y atención dedicada.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1543807535-eceef0bc6599?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Contingentes</span><h3>Grupos</h3><p>Salidas para delegaciones, instituciones y grupos de amigos, con todo coordinado.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Egresados</span><h3>Estudiantes</h3><p>Viajes de egresados y estudiantiles, seguros y llenos de momentos para recordar.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Eventos</span><h3>Congresos</h3><p>Logística completa para congresos y convenciones: traslados, sedes y alojamiento.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Celebraciones</span><h3>Encuentros</h3><p>Encuentros, eventos y celebraciones grupales organizados de principio a fin.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Córdoba</span><h3>Villa Carlos Paz</h3><p>El clásico destino serrano: lago, sierras y la mejor temporada de espectáculos.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====== SALIDAS INTERNACIONALES (scroll horizontal) ====== -->
+    <section id="internacional" class="destinos">
+      <div class="destinos-bg">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+      <div class="destinos-track" id="internacionalTrack">
+        <!-- Cards (orden visual al desplazar: México → Nueva York → Río → España → Roma → París → Londres → Dubái → Tokio) -->
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Japón</span><h3>Tokio</h3><p>Tecnología, tradición y la vibrante cultura urbana del Japón.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Emiratos</span><h3>Dubái</h3><p>Lujo, arquitectura futurista y experiencias únicas en el desierto.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Reino Unido</span><h3>Londres</h3><p>Tradición, teatros del West End y la energía de una capital mundial.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Francia</span><h3>París</h3><p>La ciudad luz: arte, romance y los íconos más famosos del mundo.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Italia</span><h3>Roma</h3><p>Historia, arte y escenarios milenarios en la Ciudad Eterna.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1773708927973-6aa9c6315c5b?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">España</span><h3>España</h3><p>La cuna de la danza española y el flamenco, un destino soñado para tus bailarines.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Brasil</span><h3>Río de Janeiro</h3><p>Playas, samba y los paisajes más icónicos de toda Sudamérica.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">EE.UU.</span><h3>Nueva York</h3><p>La ciudad que nunca duerme: Broadway, rascacielos y energía sin igual.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Caribe</span><h3>México</h3><p>Sol y playas del Caribe mexicano para combinar descanso, eventos y diversión.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+
+        <!-- Panel intro (a la derecha: aparece primero en el scroll invertido) -->
+        <div class="destino-panel destino-intro">
+          <p class="section-eyebrow">Salidas internacionales</p>
+          <h2 class="panel-title">El mundo <span class="text-gold">te espera</span></h2>
+          <p class="panel-sub"><i class="fa-solid fa-arrow-left-long"></i> Recorré los destinos más soñados del planeta.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== TREKKING (scroll horizontal invertido) ====== -->
+    <section id="trekking" class="destinos trekking">
+      <div class="destinos-bg">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+      <div class="destinos-track" id="trekkingTrack">
+        <!-- Panel intro (a la izquierda) -->
+        <div class="destino-panel destino-intro">
+          <p class="section-eyebrow">Trekking &amp; expediciones</p>
+          <h2 class="panel-title">Aventura en <span class="text-gold">la naturaleza</span></h2>
+          <p class="panel-sub">Desplazate <i class="fa-solid fa-arrow-right-long"></i> por Córdoba, Mendoza, Bariloche y Tierra del Fuego.</p>
+        </div>
+
+        <!-- Cards (orden visual al desplazar: Córdoba → Mendoza → Bariloche → Tierra del Fuego) -->
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Sierras</span><h3>Córdoba</h3><p>Senderos por las Sierras Grandes, cerros y ríos serranos. Ideal para iniciarse.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Cuyo</span><h3>Mendoza</h3><p>Trekking de altura en plena Cordillera de los Andes, a los pies del Aconcagua.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Río Negro</span><h3>Bariloche</h3><p>Bosques, lagos y refugios de montaña en el corazón de la Patagonia.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="destino-card" data-cursor style="--img:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80')">
+          <div class="destino-img"></div><div class="destino-overlay"></div>
+          <div class="destino-content"><span class="destino-tag">Tierra del Fuego</span><h3>Tierra del Fuego</h3><p>Expediciones al fin del mundo, entre montañas, bosques y el canal Beagle.</p><a href="#contacto" class="destino-btn" data-cursor>Ver más <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====== TIPS (parallax asíncrono) ====== -->
+    <section id="tips" class="tips">
+      <div class="tips-bg" aria-hidden="true">
+        <span class="stage-glow"></span>
+        <span class="beam beam-1"></span>
+        <span class="beam beam-2"></span>
+        <span class="beam beam-3"></span>
+      </div>
+      <div class="tips-head">
+        <p class="section-eyebrow center" data-reveal>Tips de viaje</p>
+        <h2 class="section-title center" data-reveal-words>Listos para brillar</h2>
+      </div>
+      <div class="tips-float">
+        <div class="tip-wrap"><div class="tip-card" data-cursor><div class="tip-icon"><i class="fa-solid fa-suitcase-rolling"></i></div><h3>Maleta de escenario</h3><p>Vestuario, calzado de repuesto y kit de costura siempre en equipaje de mano.</p></div></div>
+        <div class="tip-wrap"><div class="tip-card" data-cursor><div class="tip-icon"><i class="fa-solid fa-bottle-water"></i></div><h3>Hidratación y descanso</h3><p>Dormir bien e hidratarse es clave para rendir tras el viaje.</p></div></div>
+        <div class="tip-wrap"><div class="tip-card" data-cursor><div class="tip-icon"><i class="fa-solid fa-passport"></i></div><h3>Documentación</h3><p>Pasaportes, visas y permisos de menores con anticipación. Copias digitales y físicas.</p></div></div>
+        <div class="tip-wrap"><div class="tip-card" data-cursor><div class="tip-icon"><i class="fa-solid fa-music"></i></div><h3>Respaldo de la música</h3><p>Pistas en varios formatos y dispositivos. Un USB extra salva la presentación.</p></div></div>
+        <div class="tip-wrap"><div class="tip-card" data-cursor><div class="tip-icon"><i class="fa-solid fa-kit-medical"></i></div><h3>Botiquín del grupo</h3><p>Vendas, analgésicos y cinta deportiva: imprescindibles para bailarines.</p></div></div>
+        <div class="tip-wrap"><div class="tip-card" data-cursor><div class="tip-icon"><i class="fa-solid fa-people-group"></i></div><h3>Coordinación</h3><p>Puntos de encuentro, horarios y un grupo de mensajería para todos.</p></div></div>
+        <div class="tip-wrap"><div class="tip-card" data-cursor><div class="tip-icon"><i class="fa-solid fa-shield-halved"></i></div><h3>Seguro de viaje</h3><p>Cobertura médica y de equipaje para todo el grupo, imprescindible en viajes internacionales.</p></div></div>
+        <div class="tip-wrap"><div class="tip-card" data-cursor><div class="tip-icon"><i class="fa-solid fa-person-running"></i></div><h3>Calentamiento previo</h3><p>Llegá con tiempo al teatro para entrar en calor y reconocer el escenario antes de subir.</p></div></div>
+      </div>
+    </section>
+
+    <div class="content-spacer"></div>
+  </main>
+
+  <!-- ============================================================
+       FOOTER REVELADO (sticky reveal) — Contacto + WhatsApp + datos
+       ============================================================ -->
+  <footer id="contacto" class="reveal-footer">
+    <div class="footer-glow"></div>
+    <div class="footer-inner">
+      <div class="footer-contact">
+        <p class="section-eyebrow">Contacto</p>
+        <h2 class="section-title">Llevemos a tu grupo <span class="text-gold">al mundo</span></h2>
+        <p class="footer-lead">Contanos tu proyecto y armamos una propuesta a medida. Te respondemos directo por WhatsApp.</p>
+        <ul class="contact-list">
+          <li><a href="https://wa.me/5493541661426" target="_blank" rel="noopener" class="contact-item magnetic" data-cursor><i class="fa-brands fa-whatsapp"></i> +54 9 3541 66-1426</a></li>
+          <li><a href="mailto:logisticadzm@gmail.com" class="contact-item magnetic" data-cursor><i class="fa-solid fa-envelope"></i> logisticadzm@gmail.com</a></li>
+          <li><span class="contact-item"><i class="fa-solid fa-location-dot"></i> San Antonio de Arredondo, Córdoba, Argentina</span></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="#" class="social-icon magnetic" data-cursor aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon magnetic" data-cursor aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-icon magnetic" data-cursor aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="social-icon magnetic" data-cursor aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <form id="whatsappForm" class="form-card" novalidate>
+        <div class="form-group"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" placeholder="Tu nombre y el de tu institución" data-cursor /><span class="form-error" data-for="nombre"></span></div>
+        <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" data-cursor /><span class="form-error" data-for="email"></span></div>
+        <div class="form-group"><label for="destino">Destino de interés</label><input type="text" id="destino" name="destino" placeholder="¿A dónde sueñan viajar?" data-cursor /><span class="form-error" data-for="destino"></span></div>
+        <div class="form-group"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="3" placeholder="Contanos sobre tu grupo, fechas y necesidades" data-cursor></textarea><span class="form-error" data-for="mensaje"></span></div>
+        <button type="submit" class="btn-gold btn-shine magnetic w-full" data-cursor><i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp</button>
+      </form>
+    </div>
+
+    <div class="footer-bottom">
+      <a href="#hero" class="brand" data-cursor>
+        <img src="assets/logo-camarota.png" alt="CAMAROTA TURISMO" class="brand-logo small" />
+      </a>
+      <p>&copy; <span id="year"></span> CAMAROTA TURISMO · Viajes grupales nacionales e internacionales.</p>
+      <div class="footer-legal">
+        <a href="#" data-cursor>Términos</a>
+        <a href="#" data-cursor>Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="https://wa.me/5493541661426" target="_blank" rel="noopener" class="whatsapp-float" data-cursor aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
